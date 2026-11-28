@@ -56,6 +56,7 @@ I initially entered several `git config` operations on the same line without sep
 error: no action specified
 ```
 
+
 I resolved this by entering each Git command separately.
 
 #### Missing configuration key
